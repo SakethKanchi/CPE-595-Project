@@ -1,0 +1,12 @@
+av
+cvzone
+# Match the Keras version that exported fallnet_mobilenetv2.h5.
+keras==3.9.2
+numpy
+opencv-python
+pandas
+pillow
+streamlit
+streamlit-webrtc
+tensorflow==2.19.1
+ultralytics
